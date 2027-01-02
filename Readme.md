@@ -210,25 +210,10 @@
       <a href="https://github.com/sakai1250/movie-llm">GitHub</a>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/sakai1250/drive-simu-jp">
-        <b>日本の運転練習シミュレータ (Web)</b>
-      </a>
-      <p>
-        左側通行・右ハンドル・AT車で日本の市街地を走る、Three.js製のブラウザ運転練習ゲーム。  
-        信号や一時停止を守る車・二輪車・歩行者が走り、駐車練習コースも搭載。  
-      </p>
-      <a href="https://github.com/sakai1250/drive-simu-jp">GitHub</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
       <b>Developing</b>
       <p>
         開発中
       </p>
-    </td>
-    <td align="center" width="50%">
-      <!-- Empty cell -->
     </td>
   </tr>
 </table>
@@ -277,6 +262,21 @@
         学部1年時に初めて作ったテトリス風ゲーム.  
         学科内の投票で3位を獲得。
       </p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/sakai1250/drive-simu-jp">
+        <b>日本の運転練習シミュレータ (Web)</b>
+      </a>
+      <p>
+        左側通行・右ハンドル・AT車で日本の市街地を走る、Three.js製のブラウザ運転練習ゲーム。  
+        信号や一時停止を守る車・二輪車・歩行者が走り、駐車練習コースも搭載。  
+      </p>
+      <a href="https://github.com/sakai1250/drive-simu-jp">GitHub</a>
+    </td>
+    <td align="center">
+      <!-- Empty cell -->
     </td>
   </tr>
 </table>
