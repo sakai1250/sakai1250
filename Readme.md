@@ -198,6 +198,30 @@
   </tr>
   <tr>
     <td align="center" width="50%">
+      <a href="https://github.com/sakai1250/movie-llm">
+        <img src="https://raw.githubusercontent.com/sakai1250/movie-llm/main/MovieLLM/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png" width="180" /><br>
+        <b>動画ぬき出し (iOS)</b>
+      </a>
+      <p>
+        動画の字幕やWebページ、音声ファイルから必要な情報だけを抜き出すiOSアプリ。  
+        レシピ動画から材料と手順だけを取り出したり、長尺動画の要点を整理できる。  
+        標準では端末内のApple Intelligenceで処理し、APIキーは不要。  
+      </p>
+      <a href="https://github.com/sakai1250/movie-llm">GitHub</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/sakai1250/drive-simu-jp">
+        <b>日本の運転練習シミュレータ (Web)</b>
+      </a>
+      <p>
+        左側通行・右ハンドル・AT車で日本の市街地を走る、Three.js製のブラウザ運転練習ゲーム。  
+        信号や一時停止を守る車・二輪車・歩行者が走り、駐車練習コースも搭載。  
+      </p>
+      <a href="https://github.com/sakai1250/drive-simu-jp">GitHub</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
       <b>Developing</b>
       <p>
         開発中
